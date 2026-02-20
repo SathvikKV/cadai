@@ -1,0 +1,20 @@
+{
+    "units": "mm",
+    "part_type": "plate",
+    "params": {
+        "L": 120,
+        "W": 60,
+        "T": 8
+    },
+    "features": [
+        {
+            "type": "hole_pattern_4_corners",
+            "diameter": 6,
+            "corner_offset": 10
+        },
+        {
+            "type": "fillet_top_edges",
+            "radius": 2
+        }
+    ]
+}
